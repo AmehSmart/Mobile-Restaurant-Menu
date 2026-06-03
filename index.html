@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+    <header>
+        <h1>Jimmy's Diner</h1>
+        <h3>The best burgers and pizza in town!</h3>
+    </header>
+   <div id="container" class="container">   
+            <div id="payment-modal" class="modal hidden">
+
+    <div class="modal-content">
+
+        <h2>Enter card details</h2>
+
+        <form id="payment-form">
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                placeholder="Enter card number"
+                required
+            >
+
+            <input
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]*"
+                placeholder="Enter CVV"
+                required
+            >
+
+            <button type="submit" class="pay-button">
+                Pay
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+   </div>
+
+   <div id="order-container">
+    
+   </div>
+
+	<script type="module" src="index.js" ></script>
+    </body>
+</html>
